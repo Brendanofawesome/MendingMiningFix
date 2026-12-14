@@ -40,7 +40,7 @@ component when it repairs durability, so that comparison fails and mining
 progress is reset.
 
 MendingFix wraps that comparison in the client
-Wraps `MultiPlayerGameMode.sameDestroyTarget` method to ignores differences in the
+Wraps `MultiPlayerGameMode.sameDestroyTarget` method to ignore differences in the
 `DAMAGE` component. Other item components are still compared normally.
 
 ## License
