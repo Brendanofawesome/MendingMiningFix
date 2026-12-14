@@ -34,13 +34,13 @@ servers may consider this behavior cheating or an unfair advantage.
 
 ## How it works
 
-Minecraft normally compares the complete item stack when deciding whether the
+Minecraft normally compares the complete item stack (all item attributes) when deciding whether the
 player is still mining the same target. Mending changes the tool's damage
-component when it repairs durability, so that comparison can fail and mining
+component when it repairs durability, so that comparison fails and mining
 progress is reset.
 
 MendingFix wraps that comparison in the client
-`MultiPlayerGameMode.sameDestroyTarget` method and ignores differences in the
+Wraps `MultiPlayerGameMode.sameDestroyTarget` method to ignores differences in the
 `DAMAGE` component. Other item components are still compared normally.
 
 ## License
